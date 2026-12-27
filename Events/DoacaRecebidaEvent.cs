@@ -5,9 +5,10 @@ using System.Threading.Tasks;
 
 namespace Ong.Shared.Events
 {
-    public class DoacaoEnviadaEvent
+    public class DoacaoRecebidaEvent
     {
-        public Guid IdCampanha { get; set; }
+        public Guid CampanhaId { get; set; }
         public decimal ValorDoacao { get; set; }
+        public Guid IdUsuario { get; set; }
     }
 }
