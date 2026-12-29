@@ -1,6 +1,6 @@
 # Ong-Shared
 
-Biblioteca compartilhada do projeto **Ong Project**.
+Biblioteca compartilhada do projeto **SC (Solidarity Connection)**.
 
 Este repositório centraliza os contratos de eventos usados na comunicação assíncrona entre os microsserviços. A ideia é manter uma única definição dos eventos publicados e consumidos via RabbitMQ/MassTransit, evitando duplicação de classes em cada serviço.
 
